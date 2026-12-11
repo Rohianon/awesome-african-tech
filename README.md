@@ -53,6 +53,7 @@ Africa is home to one of the fastest-growing tech ecosystems in the world — wi
 - [daraja-go](https://github.com/jwambugu/mpesa-golang-sdk) - Go SDK for M-Pesa Daraja API integration.
 - [ussd_engine](https://github.com/habbes/ussd-go) - Go library for building USSD applications.
 - [Ocrarium](https://github.com/nicholaskajoh/ocrarium) - Computer vision project for Nigerian license plate recognition.
+- [cheki](https://github.com/1RB/cheki) - Free, open-source verifier for Ethiopian bank and mobile money receipts, with a no-key REST API and SDKs.
 
 ## Developer Communities
 
